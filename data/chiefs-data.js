@@ -3396,6 +3396,22 @@ export const JUNIOR_TEAMS = {
       },
       {
         "rank": 6,
+        "team": "Jersey Hitmen",
+        "logo": "assets/images/logos/jersey-hitmen.png",
+        "isChiefs": false,
+        "gp": 23,
+        "w": 12,
+        "l": 11,
+        "otl": 0,
+        "pts": 24,
+        "gf": 102,
+        "ga": 115,
+        "diff": "-13",
+        "streak": "1W",
+        "pct": ".522"
+      },
+      {
+        "rank": 7,
         "team": "Wilkes-Barre Scranton Knights",
         "logo": "assets/images/logos/wbs-knights.png",
         "isChiefs": false,
@@ -3409,22 +3425,6 @@ export const JUNIOR_TEAMS = {
         "diff": "+18",
         "streak": "2W",
         "pct": ".639"
-      },
-      {
-        "rank": 7,
-        "team": "Jersey Hitmen",
-        "logo": "assets/images/logos/jersey-hitmen.png",
-        "isChiefs": false,
-        "gp": 22,
-        "w": 11,
-        "l": 11,
-        "otl": 0,
-        "pts": 22,
-        "gf": 95,
-        "ga": 111,
-        "diff": "-16",
-        "streak": "2L",
-        "pct": ".500"
       },
       {
         "rank": 8,
