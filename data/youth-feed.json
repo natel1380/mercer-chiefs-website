@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-04T19:27:57.886Z",
+  "lastSynced": "2026-12-05T02:05:29.953Z",
   "seasonLabel": "2026/27",
   "totalTeams": 29,
   "teams": [
@@ -7271,22 +7271,12 @@
       "season": "2026/27",
       "headCoach": "Oktay Armagan",
       "level": "9U Squirt Minor AAA",
-      "record": "0-10-2",
+      "record": "0-11-2",
       "pts": 2,
       "rank": "#17",
-      "standingSummary": "0-10-2 | 2 PTS | #17 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "0-11-2 | 2 PTS | #17 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10307&season=190&stat_class=1",
       "featuredSchedule": [
-        {
-          "id": "82443",
-          "date": "2026-12-05",
-          "time": "08:30 AM",
-          "opp": "Generals 9U",
-          "rink": "Red Bank Armory",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=82443",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82443"
-        },
         {
           "id": "84468",
           "date": "2026-12-06",
@@ -7594,16 +7584,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "82443",
-          "date": "2026-12-05",
-          "time": "08:30 AM",
-          "opp": "Generals 9U",
-          "rink": "Red Bank Armory",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=82443",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82443"
-        },
-        {
           "id": "84468",
           "date": "2026-12-06",
           "time": "11:00 AM",
@@ -7705,6 +7685,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "82443",
+          "date": "2026-12-05",
+          "time": "08:30 AM",
+          "opp": "Red Bank Generals 9U",
+          "rink": "Red Bank Armory",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "3-6",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=82443",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=82443"
+        },
         {
           "id": "81036",
           "date": "2026-10-25",
