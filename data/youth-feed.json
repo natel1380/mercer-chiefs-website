@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-05T18:59:06.123Z",
+  "lastSynced": "2026-12-06T00:59:02.579Z",
   "seasonLabel": "2026/27",
   "totalTeams": 29,
   "teams": [
@@ -8783,10 +8783,10 @@
       "season": "2026/27",
       "headCoach": "Michael Cook",
       "level": "18U Midget Major A",
-      "record": "8-15-2",
-      "pts": 23,
+      "record": "9-15-2",
+      "pts": 25,
       "rank": "#12",
-      "standingSummary": "8-15-2 | 23 PTS | #12 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "9-15-2 | 25 PTS | #12 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9878&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -9374,16 +9374,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77048"
         },
         {
-          "id": "76680",
-          "date": "2026-12-05",
-          "time": "01:40 PM",
-          "opp": "Wildcats 18GRY Karaban",
-          "rink": "Pro Skate Olympic",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76680",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76680"
-        },
-        {
           "id": "76681",
           "date": "2026-12-06",
           "time": "08:45 AM",
@@ -9435,6 +9425,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "76680",
+          "date": "2026-12-05",
+          "time": "01:40 PM",
+          "opp": "Jersey Shore Wildcats 18GRY Karaban",
+          "rink": "Pro Skate Olympic",
+          "loc": "Home",
+          "outcome": "W",
+          "score": "7-0",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76680",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76680"
+        },
         {
           "id": "77956",
           "date": "2026-11-21",
@@ -17333,10 +17336,10 @@
       "season": "2026/27",
       "headCoach": "Ivan Chavez",
       "level": "10U Squirt B",
-      "record": "15-4-2",
-      "pts": 40,
+      "record": "16-4-2",
+      "pts": 42,
       "rank": "#3",
-      "standingSummary": "15-4-2 | 40 PTS | #3 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "16-4-2 | 42 PTS | #3 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14950&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -17764,16 +17767,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77511"
         },
         {
-          "id": "76554",
-          "date": "2026-12-05",
-          "time": "03:15 PM",
-          "opp": "Bandits 10M Gold",
-          "rink": "East Brunswick  Rink 2",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76554",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76554"
-        },
-        {
           "id": "76555",
           "date": "2026-12-06",
           "time": "03:10 PM",
@@ -17855,6 +17848,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "76554",
+          "date": "2026-12-05",
+          "time": "03:15 PM",
+          "opp": "NJ Bandits 10M Gold",
+          "rink": "East Brunswick  Rink 2",
+          "loc": "Home",
+          "outcome": "W",
+          "score": "11-0",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76554",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76554"
+        },
         {
           "id": "77530",
           "date": "2026-11-21",
