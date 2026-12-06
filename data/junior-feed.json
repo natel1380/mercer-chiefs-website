@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-06T08:52:38.246Z",
+  "lastSynced": "2026-12-06T17:53:15.737Z",
   "seasonLabel": "2026-27",
   "ncdc": {
     "id": "ncdc",
@@ -3370,16 +3370,16 @@
         "team": "Red Bank Generals",
         "logo": "assets/images/logos/red-bank-generals.png",
         "isChiefs": false,
-        "gp": 19,
+        "gp": 20,
         "w": 12,
-        "l": 6,
+        "l": 7,
         "otl": 0,
         "pts": 25,
-        "gf": 82,
-        "ga": 46,
-        "diff": "+36",
-        "streak": "1L",
-        "pct": ".658"
+        "gf": 83,
+        "ga": 51,
+        "diff": "+32",
+        "streak": "2L",
+        "pct": ".625"
       },
       {
         "rank": 6,
