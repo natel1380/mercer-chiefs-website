@@ -1769,16 +1769,16 @@ export const JUNIOR_TEAMS = {
         "team": "P.A.L. Junior Islanders",
         "logo": "assets/images/logos/pal-jr-islanders.png",
         "isChiefs": false,
-        "gp": 22,
-        "w": 16,
+        "gp": 23,
+        "w": 17,
         "l": 5,
         "otl": 1,
-        "pts": 33,
-        "gf": 78,
-        "ga": 52,
-        "diff": "+26",
-        "streak": "1L",
-        "pct": ".750"
+        "pts": 35,
+        "gf": 82,
+        "ga": 55,
+        "diff": "+27",
+        "streak": "1W",
+        "pct": ".761"
       },
       {
         "rank": 2,
@@ -1801,16 +1801,16 @@ export const JUNIOR_TEAMS = {
         "team": "Jersey Hitmen",
         "logo": "assets/images/logos/jersey-hitmen.png",
         "isChiefs": false,
-        "gp": 23,
+        "gp": 24,
         "w": 13,
-        "l": 7,
+        "l": 8,
         "otl": 2,
         "pts": 29,
-        "gf": 81,
-        "ga": 66,
-        "diff": "+15",
-        "streak": "3W",
-        "pct": ".630"
+        "gf": 84,
+        "ga": 70,
+        "diff": "+14",
+        "streak": "1L",
+        "pct": ".604"
       },
       {
         "rank": 4,
@@ -8644,10 +8644,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Chris Barcless",
     "level": "13U Bantam Minor AAA",
-    "record": "8-5-1",
-    "pts": 21,
+    "record": "9-5-1",
+    "pts": 23,
     "rank": "#7",
-    "standingSummary": "8-5-1 | 21 PTS | #7 Tier 1 Hockey Federation (THF)",
+    "standingSummary": "9-5-1 | 23 PTS | #7 Tier 1 Hockey Federation (THF)",
     "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=11519&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -9059,16 +9059,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82128"
       },
       {
-        "id": "82470",
-        "date": "2026-12-06",
-        "time": "11:30 AM",
-        "opp": "Generals 13U",
-        "rink": "Red Bank Armory",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=82470",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82470"
-      },
-      {
         "id": "81886",
         "date": "2026-12-12",
         "time": "01:30 PM",
@@ -9150,6 +9140,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "82470",
+        "date": "2026-12-06",
+        "time": "11:30 AM",
+        "opp": "Red Bank Generals 13U",
+        "rink": "Red Bank Armory",
+        "loc": "Away",
+        "outcome": "W",
+        "score": "4-2",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=82470",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=82470"
+      },
       {
         "id": "82935",
         "date": "2026-12-05",
@@ -9999,10 +10002,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Oktay Armagan",
     "level": "11U Peewee Minor AAA",
-    "record": "8-4-1",
-    "pts": 22,
+    "record": "9-4-1",
+    "pts": 24,
     "rank": "#3",
-    "standingSummary": "8-4-1 | 22 PTS | #3 Tier 1 Hockey Federation (THF)",
+    "standingSummary": "9-4-1 | 24 PTS | #3 Tier 1 Hockey Federation (THF)",
     "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10302&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -10436,16 +10439,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82353"
       },
       {
-        "id": "82350",
-        "date": "2026-12-06",
-        "time": "02:00 PM",
-        "opp": "Wolfpack 11U",
-        "rink": "The Club At Woodbridge Rink 1",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=82350",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82350"
-      },
-      {
         "id": "81864",
         "date": "2026-12-19",
         "time": "03:00 PM",
@@ -10577,6 +10570,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "82350",
+        "date": "2026-12-06",
+        "time": "02:00 PM",
+        "opp": "Woodbridge Wolfpack 11U",
+        "rink": "The Club At Woodbridge Rink 1",
+        "loc": "Away",
+        "outcome": "W",
+        "score": "4-0",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=82350",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=82350"
+      },
       {
         "id": "82722",
         "date": "2026-11-14",
@@ -11458,23 +11464,12 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Oktay Armagan",
     "level": "9U Squirt Minor AAA",
-    "record": "0-11-2",
+    "record": "0-13-2",
     "pts": 2,
     "rank": "#17",
-    "standingSummary": "0-11-2 | 2 PTS | #17 Tier 1 Hockey Federation (THF)",
+    "standingSummary": "0-13-2 | 2 PTS | #17 Tier 1 Hockey Federation (THF)",
     "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10307&season=190&stat_class=1",
-    "featuredSchedule": [
-      {
-        "id": "84468",
-        "date": "2026-12-06",
-        "time": "11:00 AM",
-        "opp": "Jr. Rangers 9U",
-        "rink": "Chelsea Piers CT South Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=84468",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=84468"
-      }
-    ],
+    "featuredSchedule": [],
     "roster": [
       {
         "no": 30,
@@ -11771,26 +11766,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "84468",
-        "date": "2026-12-06",
-        "time": "11:00 AM",
-        "opp": "Jr. Rangers 9U",
-        "rink": "Chelsea Piers CT South Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=84468",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=84468"
-      },
-      {
-        "id": "84469",
-        "date": "2026-12-06",
-        "time": "04:00 PM",
-        "opp": "Jr. Rangers 9U",
-        "rink": "Chelsea Piers CT South Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=84469",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=84469"
-      },
-      {
         "id": "81834",
         "date": "2026-12-20",
         "time": "09:45 AM",
@@ -11872,6 +11847,32 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "84468",
+        "date": "2026-12-06",
+        "time": "11:00 AM",
+        "opp": "CT Jr. Rangers 9U",
+        "rink": "Chelsea Piers CT South Rink",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "2-5",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=84468",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=84468"
+      },
+      {
+        "id": "84469",
+        "date": "2026-12-06",
+        "time": "04:00 PM",
+        "opp": "CT Jr. Rangers 9U",
+        "rink": "Chelsea Piers CT South Rink",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "4-6",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=84469",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=84469"
+      },
       {
         "id": "82443",
         "date": "2026-12-05",
@@ -12961,10 +12962,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Michael Cook",
     "level": "18U Midget Major A",
-    "record": "10-15-2",
+    "record": "10-16-2",
     "pts": 27,
     "rank": "#12",
-    "standingSummary": "10-15-2 | 27 PTS | #12 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "10-16-2 | 27 PTS | #12 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9878&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -13552,16 +13553,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77048"
       },
       {
-        "id": "77958",
-        "date": "2026-12-06",
-        "time": "12:45 PM",
-        "opp": "Avalanche 18GRY",
-        "rink": "Ice House Rink 3",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=77958",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77958"
-      },
-      {
         "id": "76682",
         "date": "2026-12-20",
         "time": "01:40 PM",
@@ -13593,6 +13584,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "77958",
+        "date": "2026-12-06",
+        "time": "12:45 PM",
+        "opp": "North Jersey Avalanche 18GRY",
+        "rink": "Ice House Rink 3",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "3-4",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=77958",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=77958"
+      },
       {
         "id": "76681",
         "date": "2026-12-06",
@@ -15566,10 +15570,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Don Migliorisi",
     "level": "14U Bantam Minor B",
-    "record": "7-8-3",
-    "pts": 20,
+    "record": "8-8-3",
+    "pts": 22,
     "rank": "#7",
-    "standingSummary": "7-8-3 | 20 PTS | #7 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "8-8-3 | 22 PTS | #7 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15078&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -15971,16 +15975,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76637"
       },
       {
-        "id": "76638",
-        "date": "2026-12-06",
-        "time": "02:00 PM",
-        "opp": "Hockey Club 14M",
-        "rink": "East Brunswick  Rink 1",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76638",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76638"
-      },
-      {
         "id": "73875",
         "date": "2026-12-13",
         "time": "01:50 PM",
@@ -16082,6 +16076,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76638",
+        "date": "2026-12-06",
+        "time": "02:00 PM",
+        "opp": "Royals Hockey Club 14M",
+        "rink": "East Brunswick  Rink 1",
+        "loc": "Home",
+        "outcome": "W",
+        "score": "4-0",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76638",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76638"
+      },
       {
         "id": "75925",
         "date": "2026-11-22",
@@ -16329,10 +16336,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Don Migliorisi",
     "level": "13U Bantam Minor AA",
-    "record": "17-8-0",
+    "record": "17-9-0",
     "pts": 42,
     "rank": "#8",
-    "standingSummary": "17-8-0 | 42 PTS | #8 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "17-9-0 | 42 PTS | #8 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15033&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -16745,16 +16752,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "76623",
-        "date": "2026-12-06",
-        "time": "01:30 PM",
-        "opp": "Bandits 13AA",
-        "rink": "Pro Skate NHL",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76623",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76623"
-      },
-      {
         "id": "76624",
         "date": "2026-12-19",
         "time": "11:10 AM",
@@ -16866,6 +16863,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76623",
+        "date": "2026-12-06",
+        "time": "01:30 PM",
+        "opp": "NJ Bandits 13AA",
+        "rink": "Pro Skate NHL",
+        "loc": "Home",
+        "outcome": "L",
+        "score": "4-8",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76623",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76623"
+      },
       {
         "id": "76622",
         "date": "2026-12-05",
@@ -17938,10 +17948,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Fritz Brown",
     "level": "12U Peewee A",
-    "record": "17-3-1",
-    "pts": 47,
+    "record": "18-3-1",
+    "pts": 49,
     "rank": "#3",
-    "standingSummary": "17-3-1 | 47 PTS | #3 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "18-3-1 | 49 PTS | #3 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15027&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -18309,16 +18319,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=78983"
       },
       {
-        "id": "76598",
-        "date": "2026-12-06",
-        "time": "11:50 AM",
-        "opp": "Rockets HC 12L ",
-        "rink": "Pro Skate NHL",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76598",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76598"
-      },
-      {
         "id": "75264",
         "date": "2026-12-19",
         "time": "11:30 AM",
@@ -18400,6 +18400,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76598",
+        "date": "2026-12-06",
+        "time": "11:50 AM",
+        "opp": "Rockets HC 12L",
+        "rink": "Pro Skate NHL",
+        "loc": "Home",
+        "outcome": "W",
+        "score": "6-1",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76598",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76598"
+      },
       {
         "id": "76420",
         "date": "2026-12-05",
@@ -21523,10 +21536,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Ivan Chavez",
     "level": "10U Squirt B",
-    "record": "16-4-2",
-    "pts": 42,
+    "record": "17-4-2",
+    "pts": 44,
     "rank": "#3",
-    "standingSummary": "16-4-2 | 42 PTS | #3 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "17-4-2 | 44 PTS | #3 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14950&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -21954,16 +21967,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77511"
       },
       {
-        "id": "76555",
-        "date": "2026-12-06",
-        "time": "03:10 PM",
-        "opp": "Bandits 10M Lofberg",
-        "rink": "Pro Skate NHL",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76555",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76555"
-      },
-      {
         "id": "75208",
         "date": "2026-12-19",
         "time": "09:20 AM",
@@ -22035,6 +22038,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76555",
+        "date": "2026-12-06",
+        "time": "03:10 PM",
+        "opp": "NJ Bandits 10M Lofberg",
+        "rink": "Pro Skate NHL",
+        "loc": "Home",
+        "outcome": "W",
+        "score": "10-1",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76555",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76555"
+      },
       {
         "id": "76554",
         "date": "2026-12-05",

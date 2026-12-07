@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-06T17:53:15.737Z",
+  "lastSynced": "2026-12-07T00:14:26.296Z",
   "seasonLabel": "2026-27",
   "ncdc": {
     "id": "ncdc",
@@ -1684,16 +1684,16 @@
         "team": "P.A.L. Junior Islanders",
         "logo": "assets/images/logos/pal-jr-islanders.png",
         "isChiefs": false,
-        "gp": 22,
-        "w": 16,
+        "gp": 23,
+        "w": 17,
         "l": 5,
         "otl": 1,
-        "pts": 33,
-        "gf": 78,
-        "ga": 52,
-        "diff": "+26",
-        "streak": "1L",
-        "pct": ".750"
+        "pts": 35,
+        "gf": 82,
+        "ga": 55,
+        "diff": "+27",
+        "streak": "1W",
+        "pct": ".761"
       },
       {
         "rank": 2,
@@ -1716,16 +1716,16 @@
         "team": "Jersey Hitmen",
         "logo": "assets/images/logos/jersey-hitmen.png",
         "isChiefs": false,
-        "gp": 23,
+        "gp": 24,
         "w": 13,
-        "l": 7,
+        "l": 8,
         "otl": 2,
         "pts": 29,
-        "gf": 81,
-        "ga": 66,
-        "diff": "+15",
-        "streak": "3W",
-        "pct": ".630"
+        "gf": 84,
+        "ga": 70,
+        "diff": "+14",
+        "streak": "1L",
+        "pct": ".604"
       },
       {
         "rank": 4,
