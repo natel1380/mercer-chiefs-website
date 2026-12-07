@@ -711,7 +711,7 @@ export const JUNIOR_TEAMS = {
         "featured": true,
         "headshot": "assets/images/players/ncdc_88_hanzak_jakub.png",
         "fullPhoto": "assets/images/players/full/ncdc_88_hanzak_jakub.jpg",
-        "gp": 18,
+        "gp": 17,
         "g": 3,
         "a": 5,
         "pts": 8,

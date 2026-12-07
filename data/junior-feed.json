@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-07T08:59:09.840Z",
+  "lastSynced": "2026-12-07T22:53:35.878Z",
   "seasonLabel": "2026-27",
   "ncdc": {
     "id": "ncdc",
@@ -626,7 +626,7 @@
         "featured": true,
         "headshot": "assets/images/players/ncdc_88_hanzak_jakub.png",
         "fullPhoto": "assets/images/players/full/ncdc_88_hanzak_jakub.jpg",
-        "gp": 18,
+        "gp": 17,
         "g": 3,
         "a": 5,
         "pts": 8,
