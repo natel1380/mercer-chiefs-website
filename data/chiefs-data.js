@@ -13961,10 +13961,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Joseph Maslott",
     "level": "16U Midget Minor A",
-    "record": "20-3-2",
-    "pts": 53,
+    "record": "21-3-2",
+    "pts": 55,
     "rank": "#4",
-    "standingSummary": "20-3-2 | 53 PTS | #4 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "21-3-2 | 55 PTS | #4 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9881&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -14395,16 +14395,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77037"
       },
       {
-        "id": "76667",
-        "date": "2026-12-06",
-        "time": "06:15 PM",
-        "opp": "Hurricanes 16L",
-        "rink": "Pro Skate NHL",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76667",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76667"
-      },
-      {
         "id": "78527",
         "date": "2026-12-12",
         "time": "03:30 PM",
@@ -14456,6 +14446,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76667",
+        "date": "2026-12-06",
+        "time": "06:15 PM",
+        "opp": "Hollydell Hurricanes 16L",
+        "rink": "Pro Skate NHL",
+        "loc": "Home",
+        "outcome": "W",
+        "score": "12-1",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76667",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76667"
+      },
       {
         "id": "76666",
         "date": "2026-12-05",
