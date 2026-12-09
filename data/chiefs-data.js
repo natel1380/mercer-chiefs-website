@@ -3471,16 +3471,16 @@ export const JUNIOR_TEAMS = {
         "team": "Jersey Hitmen",
         "logo": "assets/images/logos/jersey-hitmen.png",
         "isChiefs": false,
-        "gp": 25,
+        "gp": 26,
         "w": 12,
-        "l": 13,
+        "l": 14,
         "otl": 0,
         "pts": 24,
-        "gf": 105,
-        "ga": 131,
-        "diff": "-26",
-        "streak": "2L",
-        "pct": ".480"
+        "gf": 109,
+        "ga": 137,
+        "diff": "-28",
+        "streak": "3L",
+        "pct": ".462"
       },
       {
         "rank": 7,
