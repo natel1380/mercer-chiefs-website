@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-12T09:43:49.660Z",
+  "lastSynced": "2026-12-13T01:37:07.879Z",
   "seasonLabel": "2026/27",
   "totalTeams": 29,
   "teams": [
@@ -3842,10 +3842,10 @@
       "season": "2026/27",
       "headCoach": "Rob Colton",
       "level": "14U Bantam Major AAA",
-      "record": "8-2-0",
+      "record": "8-3-0",
       "pts": 16,
       "rank": "#3",
-      "standingSummary": "8-2-0 | 16 PTS | #3 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "8-3-0 | 16 PTS | #3 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10305&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -3857,16 +3857,6 @@
           "loc": "Home",
           "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=89257",
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=89257"
-        },
-        {
-          "id": "81899",
-          "date": "2026-12-12",
-          "time": "11:45 AM",
-          "opp": "Academy 14U",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81899",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81899"
         }
       ],
       "roster": [
@@ -4278,16 +4268,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=89257"
         },
         {
-          "id": "81899",
-          "date": "2026-12-12",
-          "time": "11:45 AM",
-          "opp": "Academy 14U",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81899",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81899"
-        },
-        {
           "id": "81900",
           "date": "2026-12-12",
           "time": "03:15 PM",
@@ -4329,6 +4309,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "81899",
+          "date": "2026-12-12",
+          "time": "11:45 AM",
+          "opp": "Atlantic Coast Academy 14U",
+          "rink": "Ice Land Black Bear Rink",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "3-5",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81899",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81899"
+        },
         {
           "id": "82477",
           "date": "2026-10-18",
@@ -4472,10 +4465,10 @@
       "season": "2026/27",
       "headCoach": "Chris Barcless",
       "level": "13U Bantam Minor AAA",
-      "record": "9-5-1",
+      "record": "9-7-1",
       "pts": 23,
       "rank": "#7",
-      "standingSummary": "9-5-1 | 23 PTS | #7 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "9-7-1 | 23 PTS | #7 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=11519&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -4887,26 +4880,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82128"
         },
         {
-          "id": "81886",
-          "date": "2026-12-12",
-          "time": "01:30 PM",
-          "opp": "Chiefs 13U",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81886",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81886"
-        },
-        {
-          "id": "81887",
-          "date": "2026-12-12",
-          "time": "05:00 PM",
-          "opp": "Chiefs 13U",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81887",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81887"
-        },
-        {
           "id": "81992",
           "date": "2027-01-10",
           "time": "09:50 AM",
@@ -4968,6 +4941,32 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "81886",
+          "date": "2026-12-12",
+          "time": "01:30 PM",
+          "opp": "Mercer Chiefs 13U",
+          "rink": "Ice Land Black Bear Rink",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "1-7",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81886",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81886"
+        },
+        {
+          "id": "81887",
+          "date": "2026-12-12",
+          "time": "05:00 PM",
+          "opp": "Mercer Chiefs 13U",
+          "rink": "Ice Land Black Bear Rink",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "2-8",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81887",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81887"
+        },
         {
           "id": "82470",
           "date": "2026-12-06",
@@ -9789,10 +9788,10 @@
       "season": "2026/27",
       "headCoach": "Joseph Maslott",
       "level": "16U Midget Minor A",
-      "record": "21-3-2",
+      "record": "21-5-2",
       "pts": 55,
       "rank": "#4",
-      "standingSummary": "21-3-2 | 55 PTS | #4 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "21-5-2 | 55 PTS | #4 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9881&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -10223,26 +10222,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77037"
         },
         {
-          "id": "78527",
-          "date": "2026-12-12",
-          "time": "03:30 PM",
-          "opp": "Phantoms 16L",
-          "rink": "Steel Ice Center West",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=78527",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=78527"
-        },
-        {
-          "id": "78528",
-          "date": "2026-12-12",
-          "time": "06:45 PM",
-          "opp": "Phantoms 16L",
-          "rink": "Steel Ice Center West",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=78528",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=78528"
-        },
-        {
           "id": "77133",
           "date": "2026-12-19",
           "time": "12:40 PM",
@@ -10274,6 +10253,32 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "78527",
+          "date": "2026-12-12",
+          "time": "03:30 PM",
+          "opp": "Lehigh Valley Phantoms 16L",
+          "rink": "Steel Ice Center West",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "3-6",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=78527",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=78527"
+        },
+        {
+          "id": "78528",
+          "date": "2026-12-12",
+          "time": "06:45 PM",
+          "opp": "Lehigh Valley Phantoms 16L",
+          "rink": "Steel Ice Center West",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "1-6",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=78528",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=78528"
+        },
         {
           "id": "76667",
           "date": "2026-12-06",
@@ -15251,10 +15256,10 @@
       "season": "2026/27",
       "headCoach": "Xan Doetsch",
       "level": "11U Peewee Minor AA",
-      "record": "11-7-1",
+      "record": "11-8-1",
       "pts": 29,
       "rank": "#10",
-      "standingSummary": "11-7-1 | 29 PTS | #10 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "11-8-1 | 29 PTS | #10 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9872&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -15553,16 +15558,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "76869",
-          "date": "2026-12-12",
-          "time": "04:40 PM",
-          "opp": "Blues 11AA",
-          "rink": "Montclair State Ice Arena Red Hawk",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76869",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76869"
-        },
-        {
           "id": "78811",
           "date": "2026-12-19",
           "time": "01:50 PM",
@@ -15674,6 +15669,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "76869",
+          "date": "2026-12-12",
+          "time": "04:40 PM",
+          "opp": "Montclair Blues 11AA",
+          "rink": "Montclair State Ice Arena Red Hawk",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "4-5",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76869",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76869"
+        },
         {
           "id": "73779",
           "date": "2026-11-15",
