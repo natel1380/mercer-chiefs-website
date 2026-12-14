@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-13T15:02:34.662Z",
+  "lastSynced": "2026-12-14T05:41:24.192Z",
   "seasonLabel": "2026/27",
   "totalTeams": 29,
   "teams": [
@@ -8789,23 +8789,12 @@
       "season": "2026/27",
       "headCoach": "Michael Cook",
       "level": "18U Midget Major A",
-      "record": "10-16-2",
-      "pts": 27,
+      "record": "11-16-2",
+      "pts": 29,
       "rank": "#12",
-      "standingSummary": "10-16-2 | 27 PTS | #12 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "11-16-2 | 29 PTS | #12 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9878&season=190&stat_class=1",
-      "featuredSchedule": [
-        {
-          "id": "77048",
-          "date": "2026-10-03",
-          "time": "12:20 PM",
-          "opp": "Kings 18GRY",
-          "rink": "Skylands Ice World Coliseum",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=77048",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77048"
-        }
-      ],
+      "featuredSchedule": [],
       "roster": [
         {
           "no": 46,
@@ -9370,16 +9359,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "77048",
-          "date": "2026-10-03",
-          "time": "12:20 PM",
-          "opp": "Kings 18GRY",
-          "rink": "Skylands Ice World Coliseum",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=77048",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77048"
-        },
-        {
           "id": "76682",
           "date": "2026-12-20",
           "time": "01:40 PM",
@@ -9411,6 +9390,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "77048",
+          "date": "2026-10-03",
+          "time": "12:20 PM",
+          "opp": "Skylands Kings 18GRY",
+          "rink": "Skylands Ice World Coliseum",
+          "loc": "Away",
+          "outcome": "W",
+          "score": "7-2",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=77048",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=77048"
+        },
         {
           "id": "77958",
           "date": "2026-12-06",
@@ -11406,10 +11398,10 @@
       "season": "2026/27",
       "headCoach": "Don Migliorisi",
       "level": "14U Bantam Minor B",
-      "record": "8-8-3",
-      "pts": 22,
+      "record": "8-8-4",
+      "pts": 23,
       "rank": "#7",
-      "standingSummary": "8-8-3 | 22 PTS | #7 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "8-8-4 | 23 PTS | #7 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15078&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -11811,16 +11803,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76637"
         },
         {
-          "id": "73875",
-          "date": "2026-12-13",
-          "time": "01:50 PM",
-          "opp": "Hurricanes 14M",
-          "rink": "Hollydell Ice Arena NHL Rink",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=73875",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=73875"
-        },
-        {
           "id": "75589",
           "date": "2027-01-02",
           "time": "12:15 PM",
@@ -11912,6 +11894,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "73875",
+          "date": "2026-12-13",
+          "time": "01:50 PM",
+          "opp": "Hollydell Hurricanes 14M",
+          "rink": "Hollydell Ice Arena NHL Rink",
+          "loc": "Away",
+          "outcome": "T",
+          "score": "5-5",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=73875",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=73875"
+        },
         {
           "id": "76638",
           "date": "2026-12-06",
@@ -14535,10 +14530,10 @@
       "season": "2026/27",
       "headCoach": "Chris Corrigan",
       "level": "12U Peewee B",
-      "record": "3-17-2",
+      "record": "3-18-2",
       "pts": 9,
       "rank": "#26",
-      "standingSummary": "3-17-2 | 9 PTS | #26 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "3-18-2 | 9 PTS | #26 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9874&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -14859,16 +14854,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "76608",
-          "date": "2026-12-13",
-          "time": "05:30 PM",
-          "opp": "Saints 12M",
-          "rink": "East Brunswick  Rink 2",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76608",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76608"
-        },
-        {
           "id": "75272",
           "date": "2026-12-19",
           "time": "09:50 AM",
@@ -14970,6 +14955,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "76608",
+          "date": "2026-12-13",
+          "time": "05:30 PM",
+          "opp": "Ramapo Saints 12M",
+          "rink": "East Brunswick  Rink 2",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "0-5",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76608",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76608"
+        },
         {
           "id": "75559",
           "date": "2026-12-06",
@@ -15942,10 +15940,10 @@
       "season": "2026/27",
       "headCoach": "Xan Doetsch",
       "level": "10U Squirt Major AA",
-      "record": "11-11-1",
+      "record": "11-12-1",
       "pts": 23,
       "rank": "#4",
-      "standingSummary": "11-11-1 | 23 PTS | #4 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "11-12-1 | 23 PTS | #4 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9870&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -16309,16 +16307,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76531"
         },
         {
-          "id": "75180",
-          "date": "2026-12-13",
-          "time": "05:30 PM",
-          "opp": "Hockey Club 10AA",
-          "rink": "RSG Arenas at Bridgewater Red Rink",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=75180",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75180"
-        },
-        {
           "id": "76540",
           "date": "2026-12-19",
           "time": "09:45 AM",
@@ -16410,6 +16398,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "75180",
+          "date": "2026-12-13",
+          "time": "05:30 PM",
+          "opp": "Rockets Hockey Club 10AA",
+          "rink": "RSG Arenas at Bridgewater Red Rink",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "2-8",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=75180",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=75180"
+        },
         {
           "id": "75630",
           "date": "2026-11-22",
@@ -16683,10 +16684,10 @@
       "season": "2026/27",
       "headCoach": "Samuel Libetti",
       "level": "10U Squirt A",
-      "record": "4-15-0",
+      "record": "4-16-0",
       "pts": 11,
       "rank": "#16",
-      "standingSummary": "4-15-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "4-16-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14939&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -16984,16 +16985,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75529"
         },
         {
-          "id": "79577",
-          "date": "2026-12-13",
-          "time": "09:55 AM",
-          "opp": "Hurricanes 10L",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=79577",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=79577"
-        },
-        {
           "id": "79578",
           "date": "2026-12-19",
           "time": "08:20 AM",
@@ -17115,6 +17106,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "79577",
+          "date": "2026-12-13",
+          "time": "09:55 AM",
+          "opp": "Hollydell Hurricanes 10L",
+          "rink": "Ice Land Black Bear Rink",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "2-4",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=79577",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=79577"
+        },
         {
           "id": "84641",
           "date": "2026-12-06",
@@ -18176,10 +18180,10 @@
       "season": "2026/27",
       "headCoach": "Nick Dimino",
       "level": "9U Squirt Minor AA",
-      "record": "12-6-1",
-      "pts": 32,
+      "record": "13-6-1",
+      "pts": 34,
       "rank": "#6",
-      "standingSummary": "12-6-1 | 32 PTS | #6 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "13-6-1 | 34 PTS | #6 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9879&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -18504,16 +18508,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "76923",
-          "date": "2026-12-13",
-          "time": "01:10 PM",
-          "opp": "Kings 9AA",
-          "rink": "Skylands Ice World Coliseum",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76923",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76923"
-        },
-        {
           "id": "76708",
           "date": "2026-12-19",
           "time": "12:50 PM",
@@ -18635,6 +18629,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "76923",
+          "date": "2026-12-13",
+          "time": "01:10 PM",
+          "opp": "Skyland Kings 9AA",
+          "rink": "Skylands Ice World Coliseum",
+          "loc": "Away",
+          "outcome": "W",
+          "score": "4-3",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76923",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76923"
+        },
         {
           "id": "75697",
           "date": "2026-11-22",
