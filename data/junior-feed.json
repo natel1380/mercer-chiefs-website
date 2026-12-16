@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-15T17:03:38.966Z",
+  "lastSynced": "2026-12-16T08:04:06.671Z",
   "seasonLabel": "2026-27",
   "ncdc": {
     "id": "ncdc",
@@ -275,6 +275,30 @@
         "ppg": 0,
         "shg": 0,
         "gwg": 0
+      },
+      {
+        "number": 16,
+        "name": "Jake Lauterstein",
+        "position": "F",
+        "shoots": "R",
+        "height": "5'10\"",
+        "weight": "161 lbs",
+        "birthYear": 2008,
+        "dob": "2008-02-15",
+        "hometown": "Ashburn, VA",
+        "commitment": null,
+        "featured": false,
+        "headshot": "assets/images/players/ncdc_16_lauterstein_jake.png",
+        "fullPhoto": "assets/images/players/full/ncdc_16_lauterstein_jake.jpg",
+        "gp": 29,
+        "g": 10,
+        "a": 10,
+        "pts": 20,
+        "pim": 22,
+        "plusMinus": "0",
+        "ppg": 4,
+        "shg": 0,
+        "gwg": 1
       },
       {
         "number": 17,
@@ -611,30 +635,6 @@
         "ppg": 0,
         "shg": 0,
         "gwg": 0
-      },
-      {
-        "number": 75,
-        "name": "Jake Lauterstein",
-        "position": "F",
-        "shoots": "R",
-        "height": "5'10\"",
-        "weight": "161 lbs",
-        "birthYear": 2008,
-        "dob": "2008-02-15",
-        "hometown": "Ashburn, VA",
-        "commitment": null,
-        "featured": false,
-        "headshot": "assets/images/players/ncdc_16_lauterstein_jake.png",
-        "fullPhoto": "assets/images/players/full/ncdc_16_lauterstein_jake.jpg",
-        "gp": 29,
-        "g": 10,
-        "a": 10,
-        "pts": 20,
-        "pim": 22,
-        "plusMinus": "0",
-        "ppg": 4,
-        "shg": 0,
-        "gwg": 1
       },
       {
         "number": 78,
