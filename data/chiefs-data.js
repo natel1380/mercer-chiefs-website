@@ -3492,6 +3492,22 @@ export const JUNIOR_TEAMS = {
       },
       {
         "rank": 3,
+        "team": "Rockets Hockey Club",
+        "logo": "assets/images/logos/rockets-hc.png",
+        "isChiefs": false,
+        "gp": 20,
+        "w": 15,
+        "l": 4,
+        "otl": 1,
+        "pts": 31,
+        "gf": 133,
+        "ga": 47,
+        "diff": "+86",
+        "streak": "1W",
+        "pct": ".775"
+      },
+      {
+        "rank": 4,
         "team": "Mercer Chiefs (Premier)",
         "logo": "assets/images/logos/mercer-chiefs-junior.png",
         "isChiefs": true,
@@ -3505,22 +3521,6 @@ export const JUNIOR_TEAMS = {
         "diff": "+38",
         "streak": "4W",
         "pct": ".705"
-      },
-      {
-        "rank": 4,
-        "team": "Rockets Hockey Club",
-        "logo": "assets/images/logos/rockets-hc.png",
-        "isChiefs": false,
-        "gp": 19,
-        "w": 14,
-        "l": 4,
-        "otl": 1,
-        "pts": 29,
-        "gf": 123,
-        "ga": 47,
-        "diff": "+76",
-        "streak": "1L",
-        "pct": ".763"
       },
       {
         "rank": 5,
@@ -3559,16 +3559,16 @@ export const JUNIOR_TEAMS = {
         "team": "Jersey Hitmen",
         "logo": "assets/images/logos/jersey-hitmen.png",
         "isChiefs": false,
-        "gp": 26,
+        "gp": 27,
         "w": 12,
-        "l": 14,
+        "l": 15,
         "otl": 0,
         "pts": 24,
         "gf": 109,
-        "ga": 137,
-        "diff": "-28",
-        "streak": "3L",
-        "pct": ".462"
+        "ga": 147,
+        "diff": "-38",
+        "streak": "4L",
+        "pct": ".444"
       },
       {
         "rank": 8,
