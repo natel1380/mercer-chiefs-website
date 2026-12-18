@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-18T15:46:44.414Z",
+  "lastSynced": "2026-12-18T20:32:07.689Z",
   "seasonLabel": "2026/27",
   "totalTeams": 29,
   "teams": [
@@ -9780,10 +9780,10 @@
       "season": "2026/27",
       "headCoach": "Joseph Maslott",
       "level": "16U Midget Minor A",
-      "record": "21-5-2",
-      "pts": 55,
+      "record": "21-5-3",
+      "pts": 56,
       "rank": "#4",
-      "standingSummary": "21-5-2 | 55 PTS | #4 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "21-5-3 | 56 PTS | #4 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9881&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -10204,16 +10204,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "77037",
-          "date": "2026-10-31",
-          "time": "05:30 PM",
-          "opp": "Kings 16L",
-          "rink": "Skylands Ice World Forum",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=77037",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77037"
-        },
-        {
           "id": "77133",
           "date": "2026-12-19",
           "time": "12:40 PM",
@@ -10245,6 +10235,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "77037",
+          "date": "2026-10-31",
+          "time": "05:30 PM",
+          "opp": "Skylands Kings 16L",
+          "rink": "Skylands Ice World Forum",
+          "loc": "Away",
+          "outcome": "T",
+          "score": "0-0",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=77037",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=77037"
+        },
         {
           "id": "78527",
           "date": "2026-12-12",
