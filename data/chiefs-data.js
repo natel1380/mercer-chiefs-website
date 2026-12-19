@@ -1905,19 +1905,35 @@ export const JUNIOR_TEAMS = {
         "team": "Rockets Hockey Club",
         "logo": "assets/images/logos/rockets-hc.png",
         "isChiefs": false,
-        "gp": 28,
+        "gp": 29,
         "w": 12,
-        "l": 13,
+        "l": 14,
         "otl": 3,
         "pts": 27,
-        "gf": 77,
-        "ga": 92,
-        "diff": "-15",
-        "streak": "1L",
-        "pct": ".482"
+        "gf": 79,
+        "ga": 97,
+        "diff": "-18",
+        "streak": "2L",
+        "pct": ".466"
       },
       {
         "rank": 6,
+        "team": "West Chester Wolves",
+        "logo": "assets/images/logos/west-chester-wolves.png",
+        "isChiefs": false,
+        "gp": 26,
+        "w": 11,
+        "l": 12,
+        "otl": 0,
+        "pts": 25,
+        "gf": 94,
+        "ga": 90,
+        "diff": "+4",
+        "streak": "1W",
+        "pct": ".481"
+      },
+      {
+        "rank": 7,
         "team": "Mercer Chiefs",
         "logo": "assets/images/logos/mercer-chiefs-junior.png",
         "isChiefs": true,
@@ -1931,22 +1947,6 @@ export const JUNIOR_TEAMS = {
         "diff": "-22",
         "streak": "2W",
         "pct": ".417"
-      },
-      {
-        "rank": 7,
-        "team": "West Chester Wolves",
-        "logo": "assets/images/logos/west-chester-wolves.png",
-        "isChiefs": false,
-        "gp": 25,
-        "w": 10,
-        "l": 12,
-        "otl": 0,
-        "pts": 23,
-        "gf": 89,
-        "ga": 88,
-        "diff": "+1",
-        "streak": "2L",
-        "pct": ".460"
       }
     ]
   },
@@ -3495,16 +3495,16 @@ export const JUNIOR_TEAMS = {
         "team": "Rockets Hockey Club",
         "logo": "assets/images/logos/rockets-hc.png",
         "isChiefs": false,
-        "gp": 20,
-        "w": 15,
+        "gp": 21,
+        "w": 16,
         "l": 4,
         "otl": 1,
-        "pts": 31,
-        "gf": 133,
+        "pts": 33,
+        "gf": 145,
         "ga": 47,
-        "diff": "+86",
-        "streak": "1W",
-        "pct": ".775"
+        "diff": "+98",
+        "streak": "2W",
+        "pct": ".786"
       },
       {
         "rank": 4,
@@ -3591,16 +3591,16 @@ export const JUNIOR_TEAMS = {
         "team": "New Jersey Renegades",
         "logo": "assets/images/logos/nj-renegades.png",
         "isChiefs": false,
-        "gp": 22,
+        "gp": 23,
         "w": 1,
-        "l": 19,
+        "l": 20,
         "otl": 1,
         "pts": 4,
         "gf": 39,
-        "ga": 166,
-        "diff": "-127",
-        "streak": "16L",
-        "pct": ".091"
+        "ga": 178,
+        "diff": "-139",
+        "streak": "17L",
+        "pct": ".087"
       }
     ]
   }
