@@ -111,7 +111,7 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_2_bonino_michael.png",
         "fullPhoto": "assets/images/players/full/ncdc_2_bonino_michael.jpg",
-        "gp": 14,
+        "gp": 15,
         "g": 0,
         "a": 0,
         "pts": 0,
@@ -159,7 +159,7 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_6_spiess_jack.png",
         "fullPhoto": "assets/images/players/full/ncdc_6_spiess_jack.jpg",
-        "gp": 31,
+        "gp": 32,
         "g": 4,
         "a": 11,
         "pts": 15,
@@ -207,10 +207,10 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_8_maccormick_tristan.png",
         "fullPhoto": "assets/images/players/full/ncdc_8_maccormick_tristan.jpg",
-        "gp": 31,
+        "gp": 32,
         "g": 8,
-        "a": 22,
-        "pts": 30,
+        "a": 23,
+        "pts": 31,
         "pim": 6,
         "plusMinus": "0",
         "ppg": 0,
@@ -231,11 +231,11 @@ export const JUNIOR_TEAMS = {
         "featured": true,
         "headshot": "assets/images/players/ncdc_9_jorgensen_douglas.png",
         "fullPhoto": "assets/images/players/full/ncdc_9_jorgensen_douglas.jpg",
-        "gp": 30,
-        "g": 5,
+        "gp": 31,
+        "g": 6,
         "a": 16,
-        "pts": 21,
-        "pim": 37,
+        "pts": 22,
+        "pim": 54,
         "plusMinus": "0",
         "ppg": 2,
         "shg": 0,
@@ -255,7 +255,7 @@ export const JUNIOR_TEAMS = {
         "featured": true,
         "headshot": "assets/images/players/ncdc_10_weiner_jake.png",
         "fullPhoto": "assets/images/players/full/ncdc_10_weiner_jake.jpg",
-        "gp": 13,
+        "gp": 14,
         "g": 1,
         "a": 1,
         "pts": 2,
@@ -279,7 +279,7 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_11_shin_richard.png",
         "fullPhoto": "assets/images/players/full/ncdc_11_shin_richard.jpg",
-        "gp": 28,
+        "gp": 29,
         "g": 3,
         "a": 6,
         "pts": 9,
@@ -303,10 +303,10 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_12_sarver_chris.png",
         "fullPhoto": "assets/images/players/full/ncdc_12_sarver_chris.jpg",
-        "gp": 31,
+        "gp": 32,
         "g": 4,
-        "a": 16,
-        "pts": 20,
+        "a": 17,
+        "pts": 21,
         "pim": 65,
         "plusMinus": "0",
         "ppg": 1,
@@ -351,7 +351,7 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_15_castiglia_brayden.png",
         "fullPhoto": "assets/images/players/full/ncdc_15_castiglia_brayden.jpg",
-        "gp": 17,
+        "gp": 18,
         "g": 1,
         "a": 1,
         "pts": 2,
@@ -375,11 +375,11 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_16_lauterstein_jake.png",
         "fullPhoto": "assets/images/players/full/ncdc_16_lauterstein_jake.jpg",
-        "gp": 30,
+        "gp": 31,
         "g": 12,
-        "a": 11,
-        "pts": 23,
-        "pim": 22,
+        "a": 13,
+        "pts": 25,
+        "pim": 24,
         "plusMinus": "0",
         "ppg": 5,
         "shg": 0,
@@ -399,7 +399,7 @@ export const JUNIOR_TEAMS = {
         "featured": true,
         "headshot": "assets/images/players/ncdc_17_fabry_drew.png",
         "fullPhoto": "assets/images/players/full/ncdc_17_fabry_drew.jpg",
-        "gp": 31,
+        "gp": 32,
         "g": 1,
         "a": 4,
         "pts": 5,
@@ -447,10 +447,10 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "https://d3bll69iq5agq8.cloudfront.net/usphl/player-media/6c20cd6f51156de07fd9c22c962567b8277192f18374b9e2e2bf60cc8bb2b896.jpeg",
         "fullPhoto": "https://d3bll69iq5agq8.cloudfront.net/usphl/player-media/6c20cd6f51156de07fd9c22c962567b8277192f18374b9e2e2bf60cc8bb2b896.jpeg",
-        "gp": 20,
-        "g": 5,
+        "gp": 21,
+        "g": 6,
         "a": 6,
-        "pts": 11,
+        "pts": 12,
         "pim": 6,
         "plusMinus": "0",
         "ppg": 1,
@@ -495,10 +495,10 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_20_beaudin_beaudy.png",
         "fullPhoto": "assets/images/players/full/ncdc_20_beaudin_beaudy.jpg",
-        "gp": 31,
-        "g": 8,
-        "a": 11,
-        "pts": 19,
+        "gp": 32,
+        "g": 9,
+        "a": 12,
+        "pts": 21,
         "pim": 2,
         "plusMinus": "0",
         "ppg": 3,
@@ -543,11 +543,11 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_23_ross_cameron.png",
         "fullPhoto": "assets/images/players/full/ncdc_23_ross_cameron.jpg",
-        "gp": 23,
+        "gp": 24,
         "g": 2,
         "a": 6,
         "pts": 8,
-        "pim": 14,
+        "pim": 16,
         "plusMinus": "0",
         "ppg": 1,
         "shg": 0,
@@ -567,7 +567,7 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_25_lucosky_james.png",
         "fullPhoto": "assets/images/players/full/ncdc_25_lucosky_james.jpg",
-        "gp": 23,
+        "gp": 24,
         "g": 0,
         "a": 3,
         "pts": 3,
@@ -591,7 +591,7 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "https://d3bll69iq5agq8.cloudfront.net/usphl/player-media/35462a8e3a30989b35129135eff444b214dd139bfd3eb4261aea5879dc2d6067.jpeg",
         "fullPhoto": "https://d3bll69iq5agq8.cloudfront.net/usphl/player-media/35462a8e3a30989b35129135eff444b214dd139bfd3eb4261aea5879dc2d6067.jpeg",
-        "gp": 16,
+        "gp": 17,
         "g": 0,
         "a": 1,
         "pts": 1,
@@ -615,10 +615,10 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "assets/images/players/ncdc_28_reisen_lukas.png",
         "fullPhoto": "assets/images/players/full/ncdc_28_reisen_lukas.jpg",
-        "gp": 30,
+        "gp": 31,
         "g": 6,
-        "a": 6,
-        "pts": 12,
+        "a": 7,
+        "pts": 13,
         "pim": 2,
         "plusMinus": "0",
         "ppg": 1,
@@ -687,7 +687,7 @@ export const JUNIOR_TEAMS = {
         "featured": false,
         "headshot": "https://lscluster.hockeytech.com/img/nophoto.png",
         "fullPhoto": "https://lscluster.hockeytech.com/img/nophoto.png",
-        "gp": 14,
+        "gp": 15,
         "g": 6,
         "a": 3,
         "pts": 9,
@@ -759,7 +759,7 @@ export const JUNIOR_TEAMS = {
         "featured": true,
         "headshot": "assets/images/players/ncdc_83_zajac_michael.png",
         "fullPhoto": "assets/images/players/full/ncdc_83_zajac_michael.jpg",
-        "gp": 29,
+        "gp": 30,
         "g": 5,
         "a": 11,
         "pts": 16,
@@ -807,11 +807,11 @@ export const JUNIOR_TEAMS = {
         "featured": true,
         "headshot": "assets/images/players/ncdc_91_auch_emmett.png",
         "fullPhoto": "assets/images/players/full/ncdc_91_auch_emmett.jpg",
-        "gp": 23,
+        "gp": 24,
         "g": 3,
         "a": 4,
         "pts": 7,
-        "pim": 21,
+        "pim": 23,
         "plusMinus": "0",
         "ppg": 0,
         "shg": 0,
@@ -836,12 +836,12 @@ export const JUNIOR_TEAMS = {
         "l": 6,
         "otl": 0,
         "sol": 1,
-        "ga": 28,
-        "sv": 338,
-        "sa": 366,
+        "ga": 29,
+        "sv": 363,
+        "sa": 392,
         "so": 0,
-        "gaa": "3.07",
-        "svPct": ".923",
+        "gaa": "3.18",
+        "svPct": ".926",
         "pim": 0
       },
       {
@@ -8086,10 +8086,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Rob Colton",
     "level": "14U Bantam Major AAA",
-    "record": "8-3-0",
+    "record": "8-4-0",
     "pts": 16,
     "rank": "#3",
-    "standingSummary": "8-3-0 | 16 PTS | #3 Tier 1 Hockey Federation (THF)",
+    "standingSummary": "8-4-0 | 16 PTS | #3 Tier 1 Hockey Federation (THF)",
     "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10305&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -8522,16 +8522,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81900"
       },
       {
-        "id": "81901",
-        "date": "2026-12-19",
-        "time": "11:30 AM",
-        "opp": "Generals 14U",
-        "rink": "Ice Land Black Bear Rink",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81901",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81901"
-      },
-      {
         "id": "81897",
         "date": "2027-01-09",
         "time": "01:00 PM",
@@ -8553,6 +8543,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "81901",
+        "date": "2026-12-19",
+        "time": "11:30 AM",
+        "opp": "Red Bank Generals 14U",
+        "rink": "Ice Land Black Bear Rink",
+        "loc": "Home",
+        "outcome": "L",
+        "score": "3-4",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81901",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81901"
+      },
       {
         "id": "81899",
         "date": "2026-12-12",
@@ -9419,10 +9422,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Chris Barcless",
     "level": "12U Peewee Major AAA",
-    "record": "11-7-1",
-    "pts": 30,
+    "record": "12-7-1",
+    "pts": 32,
     "rank": "#2",
-    "standingSummary": "11-7-1 | 30 PTS | #2 Tier 1 Hockey Federation (THF)",
+    "standingSummary": "12-7-1 | 32 PTS | #2 Tier 1 Hockey Federation (THF)",
     "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10303&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -9765,16 +9768,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "83489",
-        "date": "2026-12-19",
-        "time": "10:35 AM",
-        "opp": "PBK 12U ",
-        "rink": "Klick Lewis Arena Rink 2",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=83489",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=83489"
-      },
-      {
         "id": "83490",
         "date": "2026-12-19",
         "time": "01:45 PM",
@@ -9826,6 +9819,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "83489",
+        "date": "2026-12-19",
+        "time": "10:35 AM",
+        "opp": "PBK 12U",
+        "rink": "Klick Lewis Arena Rink 2",
+        "loc": "Away",
+        "outcome": "W",
+        "score": "2-1",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=83489",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=83489"
+      },
       {
         "id": "82459",
         "date": "2026-12-06",
@@ -10836,10 +10842,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Brian Batjer",
     "level": "10U Squirt Major AAA",
-    "record": "2-16-1",
-    "pts": 6,
+    "record": "3-16-1",
+    "pts": 8,
     "rank": "#16",
-    "standingSummary": "2-16-1 | 6 PTS | #16 Tier 1 Hockey Federation (THF)",
+    "standingSummary": "3-16-1 | 8 PTS | #16 Tier 1 Hockey Federation (THF)",
     "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10301&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -11190,16 +11196,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "81849",
-        "date": "2026-12-19",
-        "time": "09:45 AM",
-        "opp": "Revolution Elite 10U",
-        "rink": "Ice Land Black Bear Rink",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81849",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81849"
-      },
-      {
         "id": "81847",
         "date": "2027-01-02",
         "time": "02:30 PM",
@@ -11301,6 +11297,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "81849",
+        "date": "2026-12-19",
+        "time": "09:45 AM",
+        "opp": "Philadelphia Revolution Elite 10U",
+        "rink": "Ice Land Black Bear Rink",
+        "loc": "Home",
+        "outcome": "W",
+        "score": "6-5",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81849",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81849"
+      },
       {
         "id": "81606",
         "date": "2026-12-06",
@@ -14024,10 +14033,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Joseph Maslott",
     "level": "16U Midget Minor A",
-    "record": "21-5-3",
+    "record": "21-6-3",
     "pts": 56,
     "rank": "#4",
-    "standingSummary": "21-5-3 | 56 PTS | #4 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "21-6-3 | 56 PTS | #4 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9881&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -14448,16 +14457,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "77133",
-        "date": "2026-12-19",
-        "time": "12:40 PM",
-        "opp": "Blazers 16L ",
-        "rink": "Northeast Skate Zone Phantoms Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=77133",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77133"
-      },
-      {
         "id": "76668",
         "date": "2027-01-24",
         "time": "05:00 PM",
@@ -14479,6 +14478,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "77133",
+        "date": "2026-12-19",
+        "time": "12:40 PM",
+        "opp": "Blazers 16L",
+        "rink": "Northeast Skate Zone Phantoms Rink",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "1-7",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=77133",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=77133"
+      },
       {
         "id": "77037",
         "date": "2026-10-31",
@@ -16414,10 +16426,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Don Migliorisi",
     "level": "13U Bantam Minor AA",
-    "record": "17-9-0",
-    "pts": 42,
+    "record": "18-9-0",
+    "pts": 44,
     "rank": "#8",
-    "standingSummary": "17-9-0 | 42 PTS | #8 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "18-9-0 | 44 PTS | #8 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15033&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -16830,16 +16842,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "76624",
-        "date": "2026-12-19",
-        "time": "11:10 AM",
-        "opp": "Jaguars 13AA",
-        "rink": "Pro Skate Olympic",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76624",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76624"
-      },
-      {
         "id": "76394",
         "date": "2026-12-19",
         "time": "04:45 PM",
@@ -16941,6 +16943,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76624",
+        "date": "2026-12-19",
+        "time": "11:10 AM",
+        "opp": "Igloo Jaguars 13AA",
+        "rink": "Pro Skate Olympic",
+        "loc": "Home",
+        "outcome": "W",
+        "score": "6-1",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76624",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76624"
+      },
       {
         "id": "76623",
         "date": "2026-12-06",
@@ -17279,10 +17294,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Don Migliorisi",
     "level": "12U Peewee Major AA",
-    "record": "10-10-1",
+    "record": "10-11-1",
     "pts": 28,
     "rank": "#9",
-    "standingSummary": "10-10-1 | 28 PTS | #9 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "10-11-1 | 28 PTS | #9 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14977&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -17629,16 +17644,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "73796",
-        "date": "2026-12-19",
-        "time": "10:30 AM",
-        "opp": "Hurricanes 12AA",
-        "rink": "Hollydell Ice Arena NHL Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=73796",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=73796"
-      },
-      {
         "id": "76584",
         "date": "2026-12-20",
         "time": "03:20 AM",
@@ -17740,6 +17745,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "73796",
+        "date": "2026-12-19",
+        "time": "10:30 AM",
+        "opp": "Hollydell Hurricanes 12AA",
+        "rink": "Hollydell Ice Arena NHL Rink",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "7-8",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=73796",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=73796"
+      },
       {
         "id": "76583",
         "date": "2026-11-15",
@@ -18026,10 +18044,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Fritz Brown",
     "level": "12U Peewee A",
-    "record": "18-3-1",
-    "pts": 49,
+    "record": "19-3-1",
+    "pts": 51,
     "rank": "#3",
-    "standingSummary": "18-3-1 | 49 PTS | #3 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "19-3-1 | 51 PTS | #3 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15027&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -18397,16 +18415,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=78983"
       },
       {
-        "id": "75264",
-        "date": "2026-12-19",
-        "time": "11:30 AM",
-        "opp": "Rockets HC 12L ",
-        "rink": "RSG Arenas at Bridgewater Red Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=75264",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75264"
-      },
-      {
         "id": "78441",
         "date": "2026-12-20",
         "time": "12:45 AM",
@@ -18478,6 +18486,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "75264",
+        "date": "2026-12-19",
+        "time": "11:30 AM",
+        "opp": "Rockets HC 12L",
+        "rink": "RSG Arenas at Bridgewater Red Rink",
+        "loc": "Away",
+        "outcome": "W",
+        "score": "7-2",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=75264",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=75264"
+      },
       {
         "id": "76598",
         "date": "2026-12-06",
@@ -18777,10 +18798,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Chris Corrigan",
     "level": "12U Peewee B",
-    "record": "3-18-2",
-    "pts": 9,
+    "record": "4-18-2",
+    "pts": 11,
     "rank": "#26",
-    "standingSummary": "3-18-2 | 9 PTS | #26 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "4-18-2 | 11 PTS | #26 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9874&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -19101,16 +19122,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "75272",
-        "date": "2026-12-19",
-        "time": "09:50 AM",
-        "opp": "Rockets HC 12M ",
-        "rink": "RSG Arenas at Bridgewater Red Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=75272",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75272"
-      },
-      {
         "id": "76609",
         "date": "2026-12-20",
         "time": "12:15 PM",
@@ -19202,6 +19213,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "75272",
+        "date": "2026-12-19",
+        "time": "09:50 AM",
+        "opp": "Rockets HC 12M",
+        "rink": "RSG Arenas at Bridgewater Red Rink",
+        "loc": "Away",
+        "outcome": "W",
+        "score": "5-4",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=75272",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=75272"
+      },
       {
         "id": "76608",
         "date": "2026-12-13",
@@ -20187,10 +20211,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Xan Doetsch",
     "level": "10U Squirt Major AA",
-    "record": "11-12-1",
-    "pts": 23,
+    "record": "12-12-1",
+    "pts": 25,
     "rank": "#4",
-    "standingSummary": "11-12-1 | 23 PTS | #4 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "12-12-1 | 25 PTS | #4 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9870&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -20554,16 +20578,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76531"
       },
       {
-        "id": "76540",
-        "date": "2026-12-19",
-        "time": "09:45 AM",
-        "opp": "Hockey Club 10AA",
-        "rink": "East Brunswick  Rink 1",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76540",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76540"
-      },
-      {
         "id": "76541",
         "date": "2026-12-19",
         "time": "03:15 PM",
@@ -20645,6 +20659,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76540",
+        "date": "2026-12-19",
+        "time": "09:45 AM",
+        "opp": "Genesis Hockey Club 10AA",
+        "rink": "East Brunswick  Rink 1",
+        "loc": "Home",
+        "outcome": "W",
+        "score": "4-2",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76540",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76540"
+      },
       {
         "id": "75180",
         "date": "2026-12-13",
@@ -22433,10 +22460,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Nick Dimino",
     "level": "9U Squirt Minor AA",
-    "record": "13-6-1",
+    "record": "13-7-1",
     "pts": 34,
     "rank": "#6",
-    "standingSummary": "13-6-1 | 34 PTS | #6 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "13-7-1 | 34 PTS | #6 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9879&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -22761,16 +22788,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "76708",
-        "date": "2026-12-19",
-        "time": "12:50 PM",
-        "opp": "Blackhawks 9AA",
-        "rink": "Pro Skate NHL",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76708",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76708"
-      },
-      {
         "id": "76709",
         "date": "2026-12-20",
         "time": "10:25 AM",
@@ -22882,6 +22899,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76708",
+        "date": "2026-12-19",
+        "time": "12:50 PM",
+        "opp": "Tom's River Blackhawks 9AA",
+        "rink": "Pro Skate NHL",
+        "loc": "Home",
+        "outcome": "L",
+        "score": "4-6",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76708",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76708"
+      },
       {
         "id": "76923",
         "date": "2026-12-13",
