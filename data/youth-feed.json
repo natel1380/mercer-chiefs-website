@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-19T19:50:58.671Z",
+  "lastSynced": "2026-12-19T23:03:28.621Z",
   "seasonLabel": "2026/27",
   "totalTeams": 29,
   "teams": [
@@ -3127,23 +3127,12 @@
       "season": "2026/27",
       "headCoach": "Brett Aimone",
       "level": "15U Bantam Pure AAA",
-      "record": "7-6-1",
-      "pts": 19,
+      "record": "8-6-1",
+      "pts": 21,
       "rank": "#5",
-      "standingSummary": "7-6-1 | 19 PTS | #5 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "8-6-1 | 21 PTS | #5 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10306&season=190&stat_class=1",
-      "featuredSchedule": [
-        {
-          "id": "84042",
-          "date": "2026-12-19",
-          "time": "01:15 PM",
-          "opp": "Generals 15U",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=84042",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=84042"
-        }
-      ],
+      "featuredSchedule": [],
       "roster": [
         {
           "no": 32,
@@ -3576,16 +3565,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "84042",
-          "date": "2026-12-19",
-          "time": "01:15 PM",
-          "opp": "Generals 15U",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=84042",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=84042"
-        },
-        {
           "id": "84069",
           "date": "2026-12-20",
           "time": "12:30 PM",
@@ -3647,6 +3626,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "84042",
+          "date": "2026-12-19",
+          "time": "01:15 PM",
+          "opp": "Red Bank Generals 15U",
+          "rink": "Ice Land Black Bear Rink",
+          "loc": "Home",
+          "outcome": "W",
+          "score": "3-2",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=84042",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=84042"
+        },
         {
           "id": "82485",
           "date": "2026-11-08",
@@ -5178,10 +5170,10 @@
       "season": "2026/27",
       "headCoach": "Chris Barcless",
       "level": "12U Peewee Major AAA",
-      "record": "12-7-1",
-      "pts": 32,
+      "record": "13-7-1",
+      "pts": 34,
       "rank": "#2",
-      "standingSummary": "12-7-1 | 32 PTS | #2 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "13-7-1 | 34 PTS | #2 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10303&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -5524,16 +5516,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "83490",
-          "date": "2026-12-19",
-          "time": "01:45 PM",
-          "opp": "PBK 12U ",
-          "rink": "Klick Lewis Arena Rink 2",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=83490",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=83490"
-        },
-        {
           "id": "81627",
           "date": "2026-12-20",
           "time": "08:30 AM",
@@ -5575,6 +5557,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "83490",
+          "date": "2026-12-19",
+          "time": "01:45 PM",
+          "opp": "PBK 12U",
+          "rink": "Klick Lewis Arena Rink 2",
+          "loc": "Away",
+          "outcome": "W",
+          "score": "4-3",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=83490",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=83490"
+        },
         {
           "id": "83489",
           "date": "2026-12-19",
@@ -5835,10 +5830,10 @@
       "season": "2026/27",
       "headCoach": "Oktay Armagan",
       "level": "11U Peewee Minor AAA",
-      "record": "9-4-1",
+      "record": "9-5-1",
       "pts": 24,
       "rank": "#3",
-      "standingSummary": "9-4-1 | 24 PTS | #3 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "9-5-1 | 24 PTS | #3 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10302&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -6272,16 +6267,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82353"
         },
         {
-          "id": "81864",
-          "date": "2026-12-19",
-          "time": "03:00 PM",
-          "opp": "Jr. Islander's 11U",
-          "rink": "Ice Land Phantoms Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81864",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81864"
-        },
-        {
           "id": "81865",
           "date": "2026-12-19",
           "time": "06:15 PM",
@@ -6403,6 +6388,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "81864",
+          "date": "2026-12-19",
+          "time": "03:00 PM",
+          "opp": "PAL Jr. Islander's 11U",
+          "rink": "Ice Land Phantoms Rink",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "0-5",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81864",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81864"
+        },
         {
           "id": "82350",
           "date": "2026-12-06",
@@ -7891,10 +7889,10 @@
       "season": "2026/27",
       "headCoach": "Vincent Caruso",
       "level": "18U Midget Major AA",
-      "record": "19-9-4",
+      "record": "19-10-4",
       "pts": 50,
       "rank": "#2",
-      "standingSummary": "19-9-4 | 50 PTS | #2 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "19-10-4 | 50 PTS | #2 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15401&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -8338,16 +8336,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76697"
         },
         {
-          "id": "78374",
-          "date": "2026-12-19",
-          "time": "09:45 AM",
-          "opp": "Wolfpack 18AA",
-          "rink": "The Club At Woodbridge Rink 1",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=78374",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=78374"
-        },
-        {
           "id": "78375",
           "date": "2027-01-02",
           "time": "04:15 PM",
@@ -8369,6 +8357,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "78374",
+          "date": "2026-12-19",
+          "time": "09:45 AM",
+          "opp": "Woodbridge Wolfpack 18AA",
+          "rink": "The Club At Woodbridge Rink 1",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "4-6",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=78374",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=78374"
+        },
         {
           "id": "75615",
           "date": "2026-10-31",
@@ -15281,10 +15282,10 @@
       "season": "2026/27",
       "headCoach": "Xan Doetsch",
       "level": "11U Peewee Minor AA",
-      "record": "11-8-1",
+      "record": "11-9-1",
       "pts": 29,
       "rank": "#10",
-      "standingSummary": "11-8-1 | 29 PTS | #10 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "11-9-1 | 29 PTS | #10 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9872&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -15583,16 +15584,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "78811",
-          "date": "2026-12-19",
-          "time": "01:50 PM",
-          "opp": "Ducks 11AA",
-          "rink": "Patriot Ice Center Olympic Rink",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=78811",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=78811"
-        },
-        {
           "id": "79918",
           "date": "2026-12-20",
           "time": "11:30 AM",
@@ -15694,6 +15685,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "78811",
+          "date": "2026-12-19",
+          "time": "01:50 PM",
+          "opp": "Delaware Ducks 11AA",
+          "rink": "Patriot Ice Center Olympic Rink",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "2-4",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=78811",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=78811"
+        },
         {
           "id": "76869",
           "date": "2026-12-12",
@@ -15967,10 +15971,10 @@
       "season": "2026/27",
       "headCoach": "Xan Doetsch",
       "level": "10U Squirt Major AA",
-      "record": "12-12-1",
+      "record": "12-13-1",
       "pts": 25,
       "rank": "#4",
-      "standingSummary": "12-12-1 | 25 PTS | #4 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "12-13-1 | 25 PTS | #4 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9870&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -16334,16 +16338,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76531"
         },
         {
-          "id": "76541",
-          "date": "2026-12-19",
-          "time": "03:15 PM",
-          "opp": "Hockey Club 10AA",
-          "rink": "East Brunswick  Rink 2",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76541",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76541"
-        },
-        {
           "id": "74958",
           "date": "2027-01-02",
           "time": "10:00 AM",
@@ -16415,6 +16409,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "76541",
+          "date": "2026-12-19",
+          "time": "03:15 PM",
+          "opp": "Genesis Hockey Club 10AA",
+          "rink": "East Brunswick  Rink 2",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "4-8",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76541",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76541"
+        },
         {
           "id": "76540",
           "date": "2026-12-19",
