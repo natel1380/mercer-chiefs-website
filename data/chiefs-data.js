@@ -20931,10 +20931,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Samuel Libetti",
     "level": "10U Squirt A",
-    "record": "4-16-0",
+    "record": "4-17-0",
     "pts": 11,
     "rank": "#16",
-    "standingSummary": "4-16-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "4-17-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14939&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -21232,16 +21232,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75529"
       },
       {
-        "id": "79578",
-        "date": "2026-12-19",
-        "time": "08:20 AM",
-        "opp": "Hockey Club 10L",
-        "rink": "Ice Land Black Bear Rink",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=79578",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=79578"
-      },
-      {
         "id": "84671",
         "date": "2026-12-27",
         "time": "10:30 AM",
@@ -21353,6 +21343,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "79578",
+        "date": "2026-12-19",
+        "time": "08:20 AM",
+        "opp": "Royals Hockey Club 10L",
+        "rink": "Ice Land Black Bear Rink",
+        "loc": "Home",
+        "outcome": "L",
+        "score": "0-5",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=79578",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=79578"
+      },
       {
         "id": "79577",
         "date": "2026-12-13",
@@ -21626,10 +21629,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Ivan Chavez",
     "level": "10U Squirt B",
-    "record": "17-4-2",
-    "pts": 44,
+    "record": "18-4-2",
+    "pts": 46,
     "rank": "#3",
-    "standingSummary": "17-4-2 | 44 PTS | #3 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "18-4-2 | 46 PTS | #3 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14950&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -22057,16 +22060,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77511"
       },
       {
-        "id": "75208",
-        "date": "2026-12-19",
-        "time": "09:20 AM",
-        "opp": "Hockey Club 10M",
-        "rink": "RSG Arena at Dunellen",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=75208",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75208"
-      },
-      {
         "id": "77531",
         "date": "2027-01-10",
         "time": "08:30 AM",
@@ -22128,6 +22121,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "75208",
+        "date": "2026-12-19",
+        "time": "09:20 AM",
+        "opp": "Rockets Hockey Club 10M",
+        "rink": "RSG Arena at Dunellen",
+        "loc": "Away",
+        "outcome": "W",
+        "score": "8-2",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=75208",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=75208"
+      },
       {
         "id": "76555",
         "date": "2026-12-06",
@@ -23649,10 +23655,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "John Norcia",
     "level": "8U Mite Intermediate",
-    "record": "0-0-0",
-    "pts": 0,
+    "record": "0-0-1",
+    "pts": 1,
     "rank": "#19",
-    "standingSummary": "0-0-0 | 8 Active Players | 2026/27 Season",
+    "standingSummary": "0-0-1 | 1 PTS | #19 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=10579&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -23958,16 +23964,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81285"
       },
       {
-        "id": "83255",
-        "date": "2026-12-19",
-        "time": "07:00 AM",
-        "opp": "Wolfpack 8U INT",
-        "rink": "Ice Land Black Bear Rink",
-        "loc": "Home",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=83255",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=83255"
-      },
-      {
         "id": "83239",
         "date": "2026-12-20",
         "time": "11:45 AM",
@@ -24018,7 +24014,21 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=83253"
       }
     ],
-    "recentResults": []
+    "recentResults": [
+      {
+        "id": "83255",
+        "date": "2026-12-19",
+        "time": "07:00 AM",
+        "opp": "Woodbridge Wolfpack 8U INT",
+        "rink": "Ice Land Black Bear Rink",
+        "loc": "Home",
+        "outcome": "T",
+        "score": "0-0",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=83255",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=83255"
+      }
+    ]
   },
   {
     "id": "8u-int-red",
