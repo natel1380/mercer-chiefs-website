@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-20T14:37:40.133Z",
+  "lastSynced": "2026-12-20T18:52:47.636Z",
   "seasonLabel": "2026-27",
   "ncdc": {
     "id": "ncdc",
@@ -296,7 +296,7 @@
         "pts": 25,
         "pim": 24,
         "plusMinus": "0",
-        "ppg": 5,
+        "ppg": 6,
         "shg": 0,
         "gwg": 2
       },
@@ -316,8 +316,8 @@
         "fullPhoto": "assets/images/players/full/ncdc_17_fabry_drew.jpg",
         "gp": 32,
         "g": 1,
-        "a": 4,
-        "pts": 5,
+        "a": 5,
+        "pts": 6,
         "pim": 2,
         "plusMinus": "0",
         "ppg": 0,
@@ -416,7 +416,7 @@
         "pts": 21,
         "pim": 2,
         "plusMinus": "0",
-        "ppg": 3,
+        "ppg": 4,
         "shg": 0,
         "gwg": 1
       },
@@ -604,8 +604,8 @@
         "fullPhoto": "https://lscluster.hockeytech.com/img/nophoto.png",
         "gp": 15,
         "g": 6,
-        "a": 3,
-        "pts": 9,
+        "a": 4,
+        "pts": 10,
         "pim": 2,
         "plusMinus": "0",
         "ppg": 0,
@@ -2087,7 +2087,7 @@
         "pts": 19,
         "pim": 41,
         "plusMinus": "0",
-        "ppg": 1,
+        "ppg": 2,
         "shg": 0,
         "gwg": 0
       },
@@ -2301,7 +2301,7 @@
         "pts": 45,
         "pim": 42,
         "plusMinus": "0",
-        "ppg": 2,
+        "ppg": 3,
         "shg": 1,
         "gwg": 2
       },
