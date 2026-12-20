@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-19T23:03:28.621Z",
+  "lastSynced": "2026-12-20T01:56:39.900Z",
   "seasonLabel": "2026/27",
   "totalTeams": 29,
   "teams": [
@@ -5830,10 +5830,10 @@
       "season": "2026/27",
       "headCoach": "Oktay Armagan",
       "level": "11U Peewee Minor AAA",
-      "record": "9-5-1",
+      "record": "9-6-1",
       "pts": 24,
       "rank": "#3",
-      "standingSummary": "9-5-1 | 24 PTS | #3 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "9-6-1 | 24 PTS | #3 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10302&season=190&stat_class=1",
       "featuredSchedule": [
         {
@@ -6267,16 +6267,6 @@
           "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=82353"
         },
         {
-          "id": "81865",
-          "date": "2026-12-19",
-          "time": "06:15 PM",
-          "opp": "Jr. Islander's 11U",
-          "rink": "Ice Land Phantoms Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81865",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81865"
-        },
-        {
           "id": "81858",
           "date": "2026-12-20",
           "time": "11:15 AM",
@@ -6388,6 +6378,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "81865",
+          "date": "2026-12-19",
+          "time": "06:15 PM",
+          "opp": "PAL Jr. Islander's 11U",
+          "rink": "Ice Land Phantoms Rink",
+          "loc": "Home",
+          "outcome": "L",
+          "score": "1-9",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81865",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81865"
+        },
         {
           "id": "81864",
           "date": "2026-12-19",
@@ -7298,10 +7301,10 @@
       "season": "2026/27",
       "headCoach": "Oktay Armagan",
       "level": "9U Squirt Minor AAA",
-      "record": "0-13-2",
-      "pts": 2,
+      "record": "0-13-3",
+      "pts": 3,
       "rank": "#17",
-      "standingSummary": "0-13-2 | 2 PTS | #17 Tier 1 Hockey Federation (THF)",
+      "standingSummary": "0-13-3 | 3 PTS | #17 Tier 1 Hockey Federation (THF)",
       "officialUrl": "https://www.tier1hockeyfederation.com/team-pages/?team=10307&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -7600,16 +7603,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "81834",
-          "date": "2026-12-20",
-          "time": "09:45 AM",
-          "opp": "Hitmen 9U",
-          "rink": "Ice Land Black Bear Rink",
-          "loc": "Home",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=81834",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=81834"
-        },
-        {
           "id": "81839",
           "date": "2027-01-10",
           "time": "12:00 PM",
@@ -7681,6 +7674,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "81834",
+          "date": "2026-12-20",
+          "time": "09:45 AM",
+          "opp": "Jersey Hitmen 9U",
+          "rink": "Ice Land Black Bear Rink",
+          "loc": "Home",
+          "outcome": "T",
+          "score": "0-0",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=81834",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=81834"
+        },
         {
           "id": "84468",
           "date": "2026-12-06",
@@ -12183,10 +12189,10 @@
       "season": "2026/27",
       "headCoach": "Don Migliorisi",
       "level": "13U Bantam Minor AA",
-      "record": "18-9-0",
+      "record": "18-10-0",
       "pts": 44,
       "rank": "#8",
-      "standingSummary": "18-9-0 | 44 PTS | #8 Atlantic Hockey Federation (AHF)",
+      "standingSummary": "18-10-0 | 44 PTS | #8 Atlantic Hockey Federation (AHF)",
       "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15033&season=190&stat_class=1",
       "featuredSchedule": [],
       "roster": [
@@ -12599,16 +12605,6 @@
       ],
       "upcomingSchedule": [
         {
-          "id": "76394",
-          "date": "2026-12-19",
-          "time": "04:45 PM",
-          "opp": "Jets 13AA",
-          "rink": "Sportscare Arena Rink 2",
-          "loc": "Away",
-          "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76394",
-          "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76394"
-        },
-        {
           "id": "78271",
           "date": "2026-12-20",
           "time": "06:15 PM",
@@ -12700,6 +12696,19 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "76394",
+          "date": "2026-12-19",
+          "time": "04:45 PM",
+          "opp": "NJ Jets 13AA",
+          "rink": "Sportscare Arena Rink 2",
+          "loc": "Away",
+          "outcome": "L",
+          "score": "6-7",
+          "status": "Final",
+          "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76394",
+          "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76394"
+        },
         {
           "id": "76624",
           "date": "2026-12-19",
