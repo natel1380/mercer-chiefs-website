@@ -21031,10 +21031,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Samuel Libetti",
     "level": "10U Squirt A",
-    "record": "4-17-0",
+    "record": "4-18-0",
     "pts": 11,
     "rank": "#16",
-    "standingSummary": "4-17-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "4-18-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14939&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -21332,16 +21332,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75529"
       },
       {
-        "id": "84671",
-        "date": "2026-12-27",
-        "time": "10:30 AM",
-        "opp": "Jaguars 10L",
-        "rink": "Igloo Ice Rink Blue Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=84671",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=84671"
-      },
-      {
         "id": "84672",
         "date": "2026-12-27",
         "time": "03:30 PM",
@@ -21443,6 +21433,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "84671",
+        "date": "2026-12-27",
+        "time": "10:30 AM",
+        "opp": "Igloo Jaguars 10L",
+        "rink": "Igloo Ice Rink Blue Rink",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "0-12",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=84671",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=84671"
+      },
       {
         "id": "79578",
         "date": "2026-12-19",
