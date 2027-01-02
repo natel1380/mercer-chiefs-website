@@ -19586,10 +19586,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Xan Doetsch",
     "level": "11U Peewee Minor AA",
-    "record": "11-11-1",
+    "record": "11-12-1",
     "pts": 29,
     "rank": "#10",
-    "standingSummary": "11-11-1 | 29 PTS | #10 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "11-12-1 | 29 PTS | #10 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9872&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -19888,16 +19888,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "76871",
-        "date": "2027-01-02",
-        "time": "08:30 AM",
-        "opp": "Blues 11AA",
-        "rink": "Montclair State Ice Arena Rocky",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=76871",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76871"
-      },
-      {
         "id": "78234",
         "date": "2027-01-03",
         "time": "08:15 AM",
@@ -19969,6 +19959,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "76871",
+        "date": "2027-01-02",
+        "time": "08:30 AM",
+        "opp": "Montclair Blues 11AA",
+        "rink": "Montclair State Ice Arena Rocky",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "1-4",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=76871",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=76871"
+      },
       {
         "id": "75223",
         "date": "2026-12-20",
@@ -20281,10 +20284,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Xan Doetsch",
     "level": "10U Squirt Major AA",
-    "record": "12-13-1",
+    "record": "12-14-1",
     "pts": 25,
     "rank": "#4",
-    "standingSummary": "12-13-1 | 25 PTS | #4 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "12-14-1 | 25 PTS | #4 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9870&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -20648,16 +20651,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76531"
       },
       {
-        "id": "74958",
-        "date": "2027-01-02",
-        "time": "10:00 AM",
-        "opp": "Generals 10AA",
-        "rink": "Red Bank Armory",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=74958",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=74958"
-      },
-      {
         "id": "78203",
         "date": "2027-01-09",
         "time": "05:45 PM",
@@ -20719,6 +20712,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "74958",
+        "date": "2027-01-02",
+        "time": "10:00 AM",
+        "opp": "Red Bank Generals 10AA",
+        "rink": "Red Bank Armory",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "0-5",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=74958",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=74958"
+      },
       {
         "id": "76541",
         "date": "2026-12-19",
@@ -21031,10 +21037,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Samuel Libetti",
     "level": "10U Squirt A",
-    "record": "4-19-0",
+    "record": "4-20-0",
     "pts": 11,
     "rank": "#16",
-    "standingSummary": "4-19-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "4-20-0 | 11 PTS | #16 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=14939&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -21332,16 +21338,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75529"
       },
       {
-        "id": "77504",
-        "date": "2027-01-02",
-        "time": "08:00 AM",
-        "opp": "Colts 10L",
-        "rink": "Twin Oaks",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=77504",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=77504"
-      },
-      {
         "id": "79573",
         "date": "2027-01-03",
         "time": "08:20 AM",
@@ -21423,6 +21419,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "77504",
+        "date": "2027-01-02",
+        "time": "08:00 AM",
+        "opp": "Jersey Colts 10L",
+        "rink": "Twin Oaks",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "3-11",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=77504",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=77504"
+      },
       {
         "id": "84672",
         "date": "2026-12-27",
