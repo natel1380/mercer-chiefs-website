@@ -12175,10 +12175,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Vincent Caruso",
     "level": "18U Midget Major AA",
-    "record": "19-10-4",
+    "record": "19-11-4",
     "pts": 50,
     "rank": "#2",
-    "standingSummary": "19-10-4 | 50 PTS | #2 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "19-11-4 | 50 PTS | #2 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15401&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -12622,16 +12622,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76697"
       },
       {
-        "id": "78375",
-        "date": "2027-01-02",
-        "time": "04:15 PM",
-        "opp": "Wolfpack 18AA",
-        "rink": "WCC Ice Rink Rink 1",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=78375",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=78375"
-      },
-      {
         "id": "76698",
         "date": "2027-01-30",
         "time": "11:10 AM",
@@ -12643,6 +12633,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "78375",
+        "date": "2027-01-02",
+        "time": "04:15 PM",
+        "opp": "Woodbridge Wolfpack 18AA",
+        "rink": "WCC Ice Rink Rink 1",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "3-7",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=78375",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=78375"
+      },
       {
         "id": "78374",
         "date": "2026-12-19",
@@ -15703,10 +15706,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Don Migliorisi",
     "level": "14U Bantam Minor B",
-    "record": "8-8-4",
+    "record": "8-9-4",
     "pts": 23,
     "rank": "#7",
-    "standingSummary": "8-8-4 | 23 PTS | #7 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "8-9-4 | 23 PTS | #7 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=15078&season=190&stat_class=1",
     "featuredSchedule": [
       {
@@ -16108,16 +16111,6 @@ export const YOUTH_TEAMS = [
         "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=76637"
       },
       {
-        "id": "75589",
-        "date": "2027-01-02",
-        "time": "12:15 PM",
-        "opp": "Blackhawks 14M",
-        "rink": "Winding River Ice Rink Indoor Rink",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=75589",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=75589"
-      },
-      {
         "id": "74116",
         "date": "2027-01-03",
         "time": "08:45 AM",
@@ -16199,6 +16192,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "75589",
+        "date": "2027-01-02",
+        "time": "12:15 PM",
+        "opp": "Tom's River Blackhawks 14M",
+        "rink": "Winding River Ice Rink Indoor Rink",
+        "loc": "Away",
+        "outcome": "L",
+        "score": "0-2",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=75589",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=75589"
+      },
       {
         "id": "73875",
         "date": "2026-12-13",
@@ -22548,10 +22554,10 @@ export const YOUTH_TEAMS = [
     "season": "2026/27",
     "headCoach": "Nick Dimino",
     "level": "9U Squirt Minor AA",
-    "record": "13-7-2",
-    "pts": 35,
+    "record": "14-7-2",
+    "pts": 37,
     "rank": "#6",
-    "standingSummary": "13-7-2 | 35 PTS | #6 Atlantic Hockey Federation (AHF)",
+    "standingSummary": "14-7-2 | 37 PTS | #6 Atlantic Hockey Federation (AHF)",
     "officialUrl": "https://atlantichockeyfederation.com/team-page/?team=9879&season=190&stat_class=1",
     "featuredSchedule": [],
     "roster": [
@@ -22876,16 +22882,6 @@ export const YOUTH_TEAMS = [
     ],
     "upcomingSchedule": [
       {
-        "id": "74933",
-        "date": "2027-01-02",
-        "time": "11:45 AM",
-        "opp": "General 9AA",
-        "rink": "Red Bank Armory",
-        "loc": "Away",
-        "scoresheetUrl": "https://stats.blackbear.timetoscore.com//generate-scorecard.php?game_id=74933",
-        "liveUrl": "http://live.blackbear.timetoscore.com//index.php?game_id=74933"
-      },
-      {
         "id": "75701",
         "date": "2027-01-03",
         "time": "09:15 AM",
@@ -22977,6 +22973,19 @@ export const YOUTH_TEAMS = [
       }
     ],
     "recentResults": [
+      {
+        "id": "74933",
+        "date": "2027-01-02",
+        "time": "11:45 AM",
+        "opp": "Red Bank General 9AA",
+        "rink": "Red Bank Armory",
+        "loc": "Away",
+        "outcome": "W",
+        "score": "12-4",
+        "status": "Final",
+        "scoresheetUrl": "https://stats.blackbear.timetoscore.com/generate-scorecard.php?game_id=74933",
+        "liveUrl": "http://live.blackbear.timetoscore.com/index.php?game_id=74933"
+      },
       {
         "id": "76709",
         "date": "2026-12-20",
